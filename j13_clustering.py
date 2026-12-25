@@ -56,3 +56,13 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+output:
+
+PS C:\Program Files\Microsoft VS Code> & 'C:\Users\DSI\AppData\Local\Programs\Python\Python315\python.exe' 'c:\Users\DSI\Desktop\j13_clustering.py'
+C:\Users\DSI\AppData\Local\Programs\Python\Python315\Lib\site-packages\sklearn\manifold\_spectral_embedding.py:317: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+Spectral Clustering -> تعداد خوشه‌ها: 2
+HDBSCAN -> تعداد خوشه‌ها: 3 | تعداد نقاط نویز (-1): 14
+PS C:\Program Files\Microsoft VS Code> 
+
